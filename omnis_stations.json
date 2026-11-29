@@ -24,12 +24,6 @@
     "portada": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiEh8f3v6_jJtjolFCKKfXLvtSAjzFzbLWUK-gOChYtUQ3hP1lUJ6S1tpF3zove1KDM_DEtNtRPS_l_WSRxD44kJHprNEmqoMbCKeE87qV0Er9pAOVNCwwBSlc4xFF1NRUHHZbUvZO3gq-f-260lbc6_xo14hZNAbaeReQ1_S4OicqCb25Pz2BMxUHilco/s1600/baladas.png"
   },
   {
-    "nombre": "Motiva ROCKS",
-    "emisora": "Pop-Rock en Español",
-    "url": "https://stream.guadigo.es/listen/motiva_rocks/motivarocks.mp3",
-    "portada": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifi0W5rhzwNZ9lUrcwFtlvmWWYNKghh6zGKjR-QYRxYGiNK9M4mBFloQjbzhJMMeJwmNp6zMrfPvSF6pceef6azxE-oRS4g9Oa7o48xX8_qWDk0iix5Q48lnoldU-zisGUbl42ckMIb7mWdcw0XGOTTtOs-f9TBgL1UYR8Jm5Awe6LpMgYaZk4cBcpfUs/s1600/motiva.png"
-  },
-  {
     "nombre": "Activa Fm",
     "emisora": "Música de éxitos",
     "url": "https://stream.serviciospararadios.es/listen/activa_fm/activafm.mp3",
@@ -66,10 +60,28 @@
     "portada": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh740KEyNDDtwW5ksRVU1pa2k8VrJ_s13klO5Yk00GFdckgh2A8KabDAnMAmYHvJps4h0M62R6RRi7IzKDrAB2iMdkqpu1G5SpRAX9DbBLr00e65TtaZw6HgotMy8u5zEYouZbuaxHlAW29e0lcifxyKFcczHvsRJJtDkGx0bCj395mgjCHD7h1ATJDh-A/s1600/Classic.png"
   },
   {
+    "nombre": "Kiss Fm",
+    "emisora": "Música más Romántica",
+    "url": "https://kissfm.kissfmradio.cires21.com/kissfm.mp3",
+    "portada": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQLI5AQxNcliSX_J36-2JR7omNb3uNocATPuWlez9_-2jxXGfsRqInKyq0435Ia7eEesmhJ_4bfWu-sPCPon6xhFupCNemMYsx4wg3Pz81Ic8NSsuu6kg6ytUj0uMbXFkNYyOZpbhWu4tbqDk7AQBzXMelVvh6smGhB89nDFNHm5om6_3bKf3fYV-j2G0/s1600/KISS-FM.jpg"
+  },
+  {
+    "nombre": "Motiva ROCKS",
+    "emisora": "Pop-Rock en Español",
+    "url": "https://stream.guadigo.es/listen/motiva_rocks/motivarocks.mp3",
+    "portada": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifi0W5rhzwNZ9lUrcwFtlvmWWYNKghh6zGKjR-QYRxYGiNK9M4mBFloQjbzhJMMeJwmNp6zMrfPvSF6pceef6azxE-oRS4g9Oa7o48xX8_qWDk0iix5Q48lnoldU-zisGUbl42ckMIb7mWdcw0XGOTTtOs-f9TBgL1UYR8Jm5Awe6LpMgYaZk4cBcpfUs/s1600/motiva.png"
+  },
+  {
     "nombre": "RockStar",
     "emisora": "Lo Mejor del Rock",
     "url": "https://stream.emisorasmusicales.net/radio/8060/rockstar.mp3",
     "portada": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjA9pOEKdqe4zVDM3uqId5wUxaUT86_KSlDpH1j2CdBSyF1sOkDXjBhlLswkgxVOQx4hRZ98iIQ4xV9uYHy9JZ9M8or1DnIOvzExR45qogtXml4pw_PS7uh4zEOeL6mjAvYqt-9ymepIjUAWlRRDAVjGCCBmfotRvouaVxWjdUUoFJ59rl855zsLaLEzx8/s1600/RockStar.png"
+  },
+  {
+    "nombre": "Rock Fm",
+    "emisora": "El Rock de siempre",
+    "url": "https://rockfm-cope-rrcast.flumotion.com/cope/rockfm-low.mp3",
+    "portada": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdiOpulmXB_pmorKeAg2PziWuRdcXzN3I3xOznjXmAGaCMB-5XFNl9Zf73b0iJqZ9yZdtoMwB1a0rod46wagcHj8iIf9HWcW-nb30IQ-bbNYTIyO91LYPyBRYZJL2bcQIjasj-_XzIAS0p_3T25W3jwePBzzvtEHxuqZbUO6rshveD5Ke1G0-QCPnCjoM/s1600/Rock.png"
   },
   {
     "nombre": "BEAM Fm",
@@ -88,12 +100,6 @@
     "emisora": "The best pop",
     "url": "https://strm112.1.fm/top40ballads_mobile_mp3",
     "portada": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiw33X6vMxEDpXngL53nZFAX0s6Rch9UQaCd52BFwqqYqoW2LbOZHDee7K8UuOTpwUyQYzkn9MElVrFR_VyKNUKv6i4gri4wXoCKnnUnBHiMXFEQd1CMu91KWWF75qbHQVaJrVQaySCffVPLMHTzCJix7QBWPXkz9HhtC4qme0OtRqg3R45ge6DuK9iO9w/s1600/Top-40-ballads.jpg"
-  },
-  {
-    "nombre": "Rock Fm",
-    "emisora": "El Rock de siempre",
-    "url": "https://rockfm-cope-rrcast.flumotion.com/cope/rockfm-low.mp3",
-    "portada": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdiOpulmXB_pmorKeAg2PziWuRdcXzN3I3xOznjXmAGaCMB-5XFNl9Zf73b0iJqZ9yZdtoMwB1a0rod46wagcHj8iIf9HWcW-nb30IQ-bbNYTIyO91LYPyBRYZJL2bcQIjasj-_XzIAS0p_3T25W3jwePBzzvtEHxuqZbUO6rshveD5Ke1G0-QCPnCjoM/s1600/Rock.png"
   },
   {
     "nombre": "Party Fm",
@@ -120,10 +126,28 @@
     "portada": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZ1d_i79nlDhbu-2Le6Ogm01-AWhSTC9tT4JUesZT9_wmU5z60cjrYWcAd_6A2lZgdYfI-Tyc-hBKZJKmqRIXyor0ZLppYC9hGih_rUw1IkzAu3BNVs585P-niQegQtU05cEjiLMWfDDRoAEdvragJZBkpOUP4AyjwiFoFE8Bn8hDbAeGUCOCuoLZ05Fs/s1600/goldFM.png"
   },
   {
+    "nombre": "La Flamenca",
+    "emisora": "Música Flamenca",
+    "url": "https://stream.emisorasmusicales.net/listen/la_flamenca/laflamenca.mp3",
+    "portada": "https://static.mytuner.mobi/media/tvos_radios/46cgsq27ge3l.png"
+  },
+  {
+    "nombre": "Flamenco Music",
+    "emisora": "Todp Flamenco",
+    "url": "https://listen.radioking.com/radio/109486/stream/148513",
+    "portada": "https://cdn-images.dzcdn.net/images/cover/0d8578da9c9c620138a8b7227700bbe2/0x1900-000000-80-0-0.jpg"
+  },
+  {
     "nombre": "Cadena Ser",
     "emisora": "Noticias y Actualidad",
     "url": "https://25633.live.streamtheworld.com/SER_MALLORCA.mp3",
     "portada": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcYRrzRmRLk1zduCtvosT5FDJ3AjfGrm3rWNMWtKF-yi880Kk9lY4kvRIL80mH2h5KRAhIO6P4OnaUfn4UOPxbcsOtJtPvK1_rR5HnEug6tADVVSNqbsCQuiti9m5aEpzOgXcbZ84yjjl7EHFSs0eXVZW9QOvS5G2w_DXhkQyhnVg8TVNCmomTcEZWtkY/s1600/SER.png"
+  },
+  {
+    "nombre": "Cope Mallorca",
+    "emisora": "Noticias y deporte",
+    "url": "https://flucast08-o-cloud.flumotion.com/cope/net1.mp3",
+    "portada": "https://static.mytuner.mobi/media/tvos_radios/Psp5v2UKHA.png"
   },
   {
     "nombre": "Radio 5",
