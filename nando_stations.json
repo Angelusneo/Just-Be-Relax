@@ -28,19 +28,19 @@
     "nombre": "Los 40 Principales",
     "emisora": "Top Música Actual",
     "url": "https://28503.live.streamtheworld.com/LOS40.mp3",
-    "portada": "https://static.mytuner.mobi/media/tvos_radios/3jk5k9pcxrp9.jpg"
+    "portada": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiUUpJPzHRkX8258dUqT9BXo1UIZClsU7Bl_809Np7NQ6ynTQrIsSU78ENrpZILfLSsJmRm9NVLtLIZlRAUxYqhOzaqrlXpM18-DHNxsvNaUVi5etlvPPqalPcnnmNu1mC8MwvdL00ijuMTKaJZ76aj4lhp5aUyxz0_DgoKh_woTX-85RS1m2Rn9Gt6zSM/s1600/40s.png"
   },
   {
     "nombre": "Los 40 Classic",
     "emisora": "Top Música vintage",
     "url": "https://21223.live.streamtheworld.com/LOS40_CLASSIC.mp3",
-    "portada": "https://recursosweb.prisaradio.com/fotos/original/010002655249.png"
+    "portada": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh740KEyNDDtwW5ksRVU1pa2k8VrJ_s13klO5Yk00GFdckgh2A8KabDAnMAmYHvJps4h0M62R6RRi7IzKDrAB2iMdkqpu1G5SpRAX9DbBLr00e65TtaZw6HgotMy8u5zEYouZbuaxHlAW29e0lcifxyKFcczHvsRJJtDkGx0bCj395mgjCHD7h1ATJDh-A/s1600/Classic.png"
   },
   {
     "nombre": "MegaStar Fm",
     "emisora": "Solo Temazos",
     "url": "https://megastar-cope-rrcast.flumotion.com/cope/megastar.mp3",
-    "portada": "https://myradioonline.es/public/uploads/radio_img/megastarfm/play_250_250.jpg"
+    "portada": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEin4nMMGxQ5AqLatIxGclgpd-3vnp2-Tfx44MoYSJWh8o9WbcpEUFT5i94LV8JLjB9gWdcWt8_nVItGr7l3TBcQ_9jgdJ8fYI9RhiPdfDbVSnl56lp1EW4M4lT4QIjbhPKdKA95SledvAReJavPSCRY9-xRCs0kexKCsYyV53M6g1EcaWZe_P-Hyb1BidM/s1600/MegaS.png"
   },
   {
     "nombre": "La Flamenca",
@@ -73,6 +73,18 @@
     "portada": "https://static.mytuner.mobi/media/tvos_radios/Psp5v2UKHA.png"
   },
   {
+    "nombre": "Radio 5",
+    "emisora": "Noticias",
+    "url": "https://rnelivestream.rtve.es/rne5/pmi/128/seglist.m3u8",
+    "portada": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUw6xtVcKM2cUFtkmR62zgYrIOnLv4Rplho7927dIJM_1TV6Ddqje2Ir4_7cc2LINyl_7-IIOH5umzBe4O19GPxQNfTfUUdqRm4zrQ08Nyh3yqyZLicAralGX3Vp1G2nzBYGc1F6y9NKMAdbqFVeEALShia-cQScjzwhi7nMflpiqXRVR6erFVIN7ksUE/s1600/R5.gif"
+  },
+  {
+    "nombre": "Melodía Fm",
+    "emisora": "Música de Siempre",
+    "url": "https://atres-live.melodia-fm.com/live/melodiafm/bitrate_1.m3u8",
+    "portada": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiiYPq_vi6fQhPeAHkB7URSaCafChclW68J_Mmzf6E4VbBlqiKYM8KkJ0YTta_N2a22Zl4MD8XyECcaY-T1u4zKzaPqlHSuF1F_7ekGCeEM6mN1vXiM3hClHw_U1eYZEmgx8ysjdbxBt9W1uGYMfVeW6lV4qJJkcA1VsB_0SixCxvoNkOJpVG8CNAJSF_s/s1600/Melod%C3%ADa-luna.png"
+  },
+  {
     "nombre": "Baladas 100 Hits",
     "emisora": "Música Romantica",
     "url": "https://strm112.1.fm/onelive_mobile_mp3",
@@ -85,16 +97,16 @@
     "portada": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifi0W5rhzwNZ9lUrcwFtlvmWWYNKghh6zGKjR-QYRxYGiNK9M4mBFloQjbzhJMMeJwmNp6zMrfPvSF6pceef6azxE-oRS4g9Oa7o48xX8_qWDk0iix5Q48lnoldU-zisGUbl42ckMIb7mWdcw0XGOTTtOs-f9TBgL1UYR8Jm5Awe6LpMgYaZk4cBcpfUs/s1600/motiva.png"
   },
   {
-    "nombre": "Melodía Fm",
-    "emisora": "Música de Siempre",
-    "url": "https://atres-live.melodia-fm.com/live/melodiafm/bitrate_1.m3u8",
-    "portada": "https://fotografias.melodia-fm.com/clipping/cmsimages02/2021/11/10/50AEF37B-89EB-4111-A2E6-DC2B988713BD/104.jpg"
+    "nombre": "RockStar",
+    "emisora": "Lo Mejor del Rock",
+    "url": "https://stream.emisorasmusicales.net/radio/8060/rockstar.mp3",
+    "portada": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjA9pOEKdqe4zVDM3uqId5wUxaUT86_KSlDpH1j2CdBSyF1sOkDXjBhlLswkgxVOQx4hRZ98iIQ4xV9uYHy9JZ9M8or1DnIOvzExR45qogtXml4pw_PS7uh4zEOeL6mjAvYqt-9ymepIjUAWlRRDAVjGCCBmfotRvouaVxWjdUUoFJ59rl855zsLaLEzx8/s1600/RockStar.png"
   },
   {
     "nombre": "Rock Fm",
     "emisora": "El Rock de siempre",
     "url": "https://rockfm-cope-rrcast.flumotion.com/cope/rockfm-low.mp3",
-    "portada": "https://is3-ssl.mzstatic.com/image/thumb/Purple115/v4/2f/c2/37/2fc23753-378e-4f8f-6d73-af799a4ee58c/AppIcon-1x_U007emarketing-85-220-6.png/246x0w.jpg"
+    "portada": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdiOpulmXB_pmorKeAg2PziWuRdcXzN3I3xOznjXmAGaCMB-5XFNl9Zf73b0iJqZ9yZdtoMwB1a0rod46wagcHj8iIf9HWcW-nb30IQ-bbNYTIyO91LYPyBRYZJL2bcQIjasj-_XzIAS0p_3T25W3jwePBzzvtEHxuqZbUO6rshveD5Ke1G0-QCPnCjoM/s1600/Rock.png"
   },
   {
     "nombre": "Dire Straits",
