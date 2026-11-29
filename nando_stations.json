@@ -43,6 +43,12 @@
     "portada": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEin4nMMGxQ5AqLatIxGclgpd-3vnp2-Tfx44MoYSJWh8o9WbcpEUFT5i94LV8JLjB9gWdcWt8_nVItGr7l3TBcQ_9jgdJ8fYI9RhiPdfDbVSnl56lp1EW4M4lT4QIjbhPKdKA95SledvAReJavPSCRY9-xRCs0kexKCsYyV53M6g1EcaWZe_P-Hyb1BidM/s1600/MegaS.png"
   },
   {
+    "nombre": "Kiss Fm",
+    "emisora": "Música más Romántica",
+    "url": "https://kissfm.kissfmradio.cires21.com/kissfm.mp3",
+    "portada": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQLI5AQxNcliSX_J36-2JR7omNb3uNocATPuWlez9_-2jxXGfsRqInKyq0435Ia7eEesmhJ_4bfWu-sPCPon6xhFupCNemMYsx4wg3Pz81Ic8NSsuu6kg6ytUj0uMbXFkNYyOZpbhWu4tbqDk7AQBzXMelVvh6smGhB89nDFNHm5om6_3bKf3fYV-j2G0/s1600/KISS-FM.jpg"
+  },
+  {
     "nombre": "La Flamenca",
     "emisora": "Música Flamenca",
     "url": "https://stream.emisorasmusicales.net/listen/la_flamenca/laflamenca.mp3",
@@ -53,12 +59,6 @@
     "emisora": "Todp Flamenco",
     "url": "https://listen.radioking.com/radio/109486/stream/148513",
     "portada": "https://cdn-images.dzcdn.net/images/cover/0d8578da9c9c620138a8b7227700bbe2/0x1900-000000-80-0-0.jpg"
-  },
-  {
-    "nombre": "Kiss Fm",
-    "emisora": "Música más Romántica",
-    "url": "https://kissfm.kissfmradio.cires21.com/kissfm.mp3",
-    "portada": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQLI5AQxNcliSX_J36-2JR7omNb3uNocATPuWlez9_-2jxXGfsRqInKyq0435Ia7eEesmhJ_4bfWu-sPCPon6xhFupCNemMYsx4wg3Pz81Ic8NSsuu6kg6ytUj0uMbXFkNYyOZpbhWu4tbqDk7AQBzXMelVvh6smGhB89nDFNHm5om6_3bKf3fYV-j2G0/s1600/KISS-FM.jpg"
   },
   {
     "nombre": "Cadena Ser",
