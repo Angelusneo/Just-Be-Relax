@@ -60,6 +60,12 @@
     "portada": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh740KEyNDDtwW5ksRVU1pa2k8VrJ_s13klO5Yk00GFdckgh2A8KabDAnMAmYHvJps4h0M62R6RRi7IzKDrAB2iMdkqpu1G5SpRAX9DbBLr00e65TtaZw6HgotMy8u5zEYouZbuaxHlAW29e0lcifxyKFcczHvsRJJtDkGx0bCj395mgjCHD7h1ATJDh-A/s1600/Classic.png"
   },
   {
+    "nombre": "Los 40 Urban",
+    "emisora": "Top Música urbana",
+    "url": "https://25543.live.streamtheworld.com/LOS40_URBAN.mp3",
+    "portada": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzrmQe0fJUrpBpZrlfhy6v6uN0niz4t2moD_my4NUhhM1cd47ZfpBazzbrNGLbz_im2YfrXaMavWIEeCS62uuLyNsAWXoGY10M02gUeS2gup-Ctw_ueyaRH_KUKulkdwm3H1OLeEcpDAO06eHUTBXGtI4jKbXLCbsVjjWkwPJX-0xowps2i8v91MQVldE/s1600/Urban.png"
+  },
+  {
     "nombre": "Kiss Fm",
     "emisora": "Música más Romántica",
     "url": "https://kissfm.kissfmradio.cires21.com/kissfm.mp3",
@@ -287,5 +293,23 @@
     "emisora": "Best Of Barry White",
     "url": "https://streaming.exclusive.radio/er-app/barrywhitehits/icecast.audio",
     "portada": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjUI1Akrt2wFz_j1FqAMzeFyXeOHtkSFpYPHWmS9UtS_HwI3aTm16r-ncop1zp9nZId3eZO-rwEjXYlyD-hH2HWnK73Z6vEANK8bgsgAVMjWIwaZue1hUjlcbevOi9pBxJ9D3b3kClv-TGMvFnHXvuL7mn92M8KfomWv_OORkM1wCuiXsEUbVZqgvSHJMA/s1600/Barry.png"
+  },
+  {
+    "nombre": "Lady Gaga",
+    "emisora": "Best Of Lady Gaga",
+    "url": "https://streaming.exclusive.radio/er-app/ladygagahits/icecast.audio",
+    "portada": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEho1jSRCiuJONrgSpBLLxJ79X7ipf0hMnYEXm5mewXEBYivUUvqdHMDzZKzOKU5ZyrS4ww-UODzocLq14dlfbCdm3JtJ0DRIePkabcQpPFrdPw5hO1YEwWDB_xyQCrjfaAwVijLP21i1a4b9OpsZn5JcZ_nEcU8ThklKJEPYKXtyOrr7bG8enYx_BF2o9c/s1600/Gaga.png"
+  },
+  {
+    "nombre": "Ed Sheeran",
+    "emisora": "Best Of Ed Sheeran",
+    "url": "https://streaming.exclusive.radio/er-app/edsheeranhits/icecast.audio",
+    "portada": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhY-pf8SYJBJQnCpzfP_h9KrvePgbI2MI0-ZFaDdYCtEu9hz9BwIAuG0p0mAaRaPOeYoxzvGQpJmKNHu728X3dpeAFM6dNAGfgnBLkQQV9_nl4KslPrsBTY73PL9psAJnwyyZatJ1rFyAsPulIwMNLLRi1MSV-WI0LmdbuIMzvJaLexD4RzT-hKo7wdaqo/s1600/Ed.png"
+  },
+  {
+    "nombre": "Britney Spears",
+    "emisora": "Best Of Britney Spears",
+    "url": "https://streaming.exclusive.radio/er-app/britneyspearshits/icecast.audio",
+    "portada": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhG3sgN048mVs7_sPCGlg3CalUjKrtUzpDyl5bpY29cPTafcqbz3UDDd0aByt3PGVC32JHBhJoZHSM2MP1QFA6vsSKuKZoyjScgOJ6aEy5yCdyBrY7VSooYqssskzl9spBlbW6lgTJW3Wm4VSYw-4EY4ZygHN-tLgA6zsIIMyaGY_zvrK8axSzZni0lq-o/s1600/Britney.png"
   }
 ]
