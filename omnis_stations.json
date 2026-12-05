@@ -138,6 +138,18 @@
     "portada": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZ1d_i79nlDhbu-2Le6Ogm01-AWhSTC9tT4JUesZT9_wmU5z60cjrYWcAd_6A2lZgdYfI-Tyc-hBKZJKmqRIXyor0ZLppYC9hGih_rUw1IkzAu3BNVs585P-niQegQtU05cEjiLMWfDDRoAEdvragJZBkpOUP4AyjwiFoFE8Bn8hDbAeGUCOCuoLZ05Fs/s1600/goldFM.png"
   },
   {
+    "nombre": "Esencia Fm",
+    "emisora": "Música Pop Latino",
+    "url": "https://stream.emisorasmusicales.net/radio/8040/esenciafm.mp3",
+    "portada": "https://media.emisorasmusicales.net/wp-content/uploads/2020/03/11023735/EsenciaFM-768x768.png"
+  },
+  {
+    "nombre": "Master Fm",
+    "emisora": "Música Pop",
+    "url": "https://stream.emisorasmusicales.net/listen/master_fm/masterfm.mp3",
+    "portada": "https://media.emisorasmusicales.net/wp-content/uploads/2024/01/22153040/masterfm-1000x1000-1.png"
+  },
+  {
     "nombre": "La Flamenca",
     "emisora": "Música Flamenca",
     "url": "https://stream.emisorasmusicales.net/listen/la_flamenca/laflamenca.mp3",
