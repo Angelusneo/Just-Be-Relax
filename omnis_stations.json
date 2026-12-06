@@ -331,6 +331,12 @@
     "portada": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgoaEu50zG1s12GOTHvtGdXtITA81vvbHmtrjkEGARY2D-ocub7kmMSP8_lGwRhLN_B2KyDTbNgaaq5sB2LbSPQw_6gjVj9r-T_l05zqQH6Wh7nyZNUXvWeuAYAAlKFWgNrRKRHxdMXRAyrgWbBcxLkvwhf0RcMDoibDuGIQ8FV3jHTZyxB8NXqKE3meu8/s1600/Shakira.png"
   },
   {
+    "nombre": "Queen",
+    "emisora": "Best Of Queen",
+    "url": "https://streaming.exclusive.radio/er-app/queenhits/icecast.audio",
+    "portada": "https://www.amoeba.com/sized-images/max/500/500/uploads/albums/covers/other//Queen_GreatestHits-4.jpg"
+  },
+  {
     "nombre": "Britney Spears",
     "emisora": "Best Of Britney Spears",
     "url": "https://streaming.exclusive.radio/er-app/britneyspearshits/icecast.audio",
