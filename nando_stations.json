@@ -127,6 +127,12 @@
     "portada": "https://play-lh.googleusercontent.com/cjwDB-n-YRsBdFzkeXSRY4dcywvIdHHUbGMeh4oV9izfbuipOvnLJUnyo52nsFiGKQ"
   },
   {
+    "nombre": "Queen",
+    "emisora": "Best Of Queen",
+    "url": "https://streaming.exclusive.radio/er-app/queenhits/icecast.audio",
+    "portada": "https://www.amoeba.com/sized-images/max/500/500/uploads/albums/covers/other//Queen_GreatestHits-4.jpg"
+  },
+  {
     "nombre": "AC/DC",
     "emisora": "Best Of ACDC",
     "url": "https://streaming.exclusive.radio/er-app/acdchits/icecast.audio",
