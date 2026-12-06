@@ -133,6 +133,24 @@
     "portada": "https://www.amoeba.com/sized-images/max/500/500/uploads/albums/covers/other//Queen_GreatestHits-4.jpg"
   },
   {
+    "nombre": "Sade",
+    "emisora": "Best Of Sade",
+    "url": "https://streaming.exclusive.radio/er-app/sade/icecast.audio",
+    "portada": "https://m.media-amazon.com/images/I/71qT7y6LnVL._UF1000,1000_QL80_.jpg"
+  },
+  {
+    "nombre": "Bruce Springsteen",
+    "emisora": "Best Of Bruce Springsteen",
+    "url": "https://streaming.exclusive.radio/er-app/springsteenhits/icecast.audio",
+    "portada": "https://cdn-p.smehost.net/sites/e8622626f9584d40b1a8fce8dfa6f567/wp-content/uploads/1995/02/springsteen-greatesthits-front.jpg"
+  },
+  {
+    "nombre": "Supertramp",
+    "emisora": "Best Of Supertramp",
+    "url": "https://streaming.exclusive.radio/er-app/supertramp/icecast.audio",
+    "portada": "hhttps://m.media-amazon.com/images/I/61CfNb64HUL._UF894,1000_QL80_.jpg"
+  },
+  {
     "nombre": "AC/DC",
     "emisora": "Best Of ACDC",
     "url": "https://streaming.exclusive.radio/er-app/acdchits/icecast.audio",
