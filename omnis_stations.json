@@ -337,6 +337,12 @@
     "portada": "https://www.amoeba.com/sized-images/max/500/500/uploads/albums/covers/other//Queen_GreatestHits-4.jpg"
   },
   {
+    "nombre": "Sting",
+    "emisora": "Best Of Queen",
+    "url": "https://streaming.exclusive.radio/er-app/stinghits/icecast.audio",
+    "portada": "https://i1.sndcdn.com/artworks-BhaQ6r1nub5CDqTj-zP3UWQ-t500x500.jpg"
+  },
+  {
     "nombre": "Britney Spears",
     "emisora": "Best Of Britney Spears",
     "url": "https://streaming.exclusive.radio/er-app/britneyspearshits/icecast.audio",
