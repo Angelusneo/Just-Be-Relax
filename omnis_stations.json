@@ -343,6 +343,18 @@
     "portada": "https://i1.sndcdn.com/artworks-BhaQ6r1nub5CDqTj-zP3UWQ-t500x500.jpg"
   },
   {
+    "nombre": "Karol G",
+    "emisora": "Best Of Karol G",
+    "url": "https://streaming.exclusive.radio/er-app/karolg/icecast.audio",
+    "portada": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjq84-NxTnEx6ysiOoi4KjeyPM4j6jRs1gebuqxkxZiXdqoKm0J9pQoFjaLS7Ap7spcLhgBbXTw8s-ozfZaAbQbRwmJt-pbMIXfbFefZXXjpg9txsyaA6HtWRN0dh7cI3oHGH-rEpins845Zu2s49KBz-uHioJEnOnoOcBjoUeP7zcZCBJ5udEVZdcloTE/s1600/Karol.png"
+  },
+  {
+    "nombre": "Donna Summer",
+    "emisora": "Best Of Donna Summer",
+    "url": "https://streaming.exclusive.radio/er-app/donnasummer/icecast.audio",
+    "portada": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEho3PadA57pLEr2Mwv-kGuBl_v40jkJ4EXXkG939W9JWznXf1uzLkWkWnGp31HfzEMa3QUyDWDPkZWeg8DeZLqgpwxxxnK5FRJGwU8kcMDCETyo0fYm0Qn4jawAtLj0TB2xTkLYKKSWiICbfJwZd2BheIhc3dCCADLTXpaY5hES02K-Ndb-wKjpjCubhz4/s1600/Dona.jpg"
+  },
+  {
     "nombre": "Britney Spears",
     "emisora": "Best Of Britney Spears",
     "url": "https://streaming.exclusive.radio/er-app/britneyspearshits/icecast.audio",
